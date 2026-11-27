@@ -35,7 +35,7 @@ Maximum-Sharpe weights (Black-Litterman): AAPL 35.7%, MSFT 19.9%, AMZN 14.0%, NV
 | BL max-Sharpe | 14.1% | 17.9% | 0.54 |
 | BL min-variance | 1.3% | 12.1% | -0.26 |
 
-![Efficient frontier and weights](images/efficient_frontier.png)
+![Efficient frontier and weights](efficient_frontier.png)
 
 ## Limitations
 - The out-of-sample test covers a single 12-month window, so it is an illustration, not proof that the model outperforms.
